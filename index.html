@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SubCentral helps you keep track of your subscriptions: analyze your expenses, discover new features, and stay up-to-date with updates."
+    />
+    <title>SubCentral</title>
+  </head>
+  <body>
+    <header>
+      <div>
+        <a href="#hero"
+          ><strong
+            ><img
+              src="images/subcentral.svg"
+              alt="SubCentral logo"
+              width="57" /></strong
+        ></a>
+      </div>
+      <div>
+        <button type="button">Sign up</button>
+        <button type="button">Log in</button>
+      </div>
+    </header>
+    <main>
+      <section id="hero">
+        <article>
+          <header>
+            <h1>SubCentral: subscriptions under control</h1>
+            <h2>Save time by combining services in one place.</h2>
+          </header>
+          <p>
+            SubCentral helps you <em>consciously</em> choose services and track
+            your expenses. We show key dates, prices, service strengths, and
+            remind you that sometimes it's worth <del>overpaying</del>
+            <ins>cancel unnecessary subscriptions</ins>.
+          </p>
+        </article>
+        <aside>
+          <h2>What's new</h2>
+          <ul>
+            <li>
+              <strong>We're open!</strong> The first users get
+              <em>instant respect</em>.
+            </li>
+            <li>Spending analytics - coming soon... <span>&#128064;</span></li>
+          </ul>
+          <p>Stay tuned for updates - news comes out every week.</p>
+        </aside>
+      </section>
+      <section id="categories">
+        <header>
+          <h2>Categories</h2>
+        </header>
+        <nav aria-label="Filter by categories">
+          <ul>
+            <li><a href="#subscription-cards">Video</a></li>
+            <li><a href="#subscription-cards">Music</a></li>
+            <li><a href="#subscription-cards">Education</a></li>
+            <li><a href="#subscription-cards">AI & Productivity</a></li>
+          </ul>
+        </nav>
+      </section>
+      <section id="subscription-cards">
+        <header>
+          <h2>Subscription cards</h2>
+        </header>
+        <article>
+          <header>
+            <img src="images/chatgpt.svg" alt="ChatGPT logo" width="80" />
+            <h3>ChatGPT Plus</h3>
+            <h4>AI & Productivity</h4>
+          </header>
+          <p>
+            Advanced access to GPT-5 models for tasks ranging from creative work
+            to data analysis.
+          </p>
+          <p><strong>Price:</strong> $20 per month</p>
+        </article>
+        <article>
+          <header>
+            <img src="images/netflix.svg" alt="Netflix logo" width="80" />
+            <h3>Netflix Standard</h3>
+            <h4>Video</h4>
+          </header>
+          <p>
+            A popular video service with a library of TV series, movies, and
+            shows.
+          </p>
+          <p><strong>Price:</strong> $15.49 per month</p>
+        </article>
+        <article>
+          <header>
+            <img src="images/spotify.svg" alt="Spotify logo" width="80" />
+            <h3>Spotify Premium</h3>
+            <h4>Music</h4>
+          </header>
+          <p>
+            A music library with millions of tracks, podcasts, and personalized
+            recommendations.
+          </p>
+          <p><strong>Price:</strong> $10.99 per month</p>
+        </article>
+        <article>
+          <header>
+            <img
+              src="images/youtube-premium.svg"
+              alt="YouTube Premium logo"
+              width="80"
+            />
+            <h3>YouTube Premium</h3>
+            <h4>Video</h4>
+          </header>
+          <p>
+            Access YouTube without ads, plus exclusive content and YouTube
+            Music.
+          </p>
+          <p><strong>Price:</strong> $13.99 per month</p>
+        </article>
+        <article>
+          <header>
+            <img src="images/jetbrains.svg" alt="GetBrains logo" width="80" />
+            <h3>GetBrains</h3>
+            <h4>Education</h4>
+          </header>
+          <p>A platform programming platform.</p>
+          <p><strong>Price:</strong> $39.00 per month</p>
+        </article>
+        <article>
+          <header>
+            <img
+              src="images/applemusic.svg"
+              alt="Apple Music logo"
+              width="80"
+            />
+            <h3>Apple Music</h3>
+            <h4>Music</h4>
+          </header>
+          <p>
+            Apple's music service with lossless audio, radio stations, and Siri
+            integration.
+          </p>
+          <p><strong>Price:</strong> $10.99 per month</p>
+        </article>
+      </section>
+      <section id="learn-more">
+        <header>
+          <h2>What users say</h2>
+        </header>
+        <blockquote>«Nice)»</blockquote>
+        <p>
+          <cite>Nikitos, senior frontend developer</cite>
+        </p>
+      </section>
+      <section id="code-demo">
+        <header>
+          <h2>Try a quick snippet</h2>
+        </header>
+        <p>
+          Curious how SubCentral keeps track of your services? Here is a tiny
+          JavaScript sketch that sums up monthly costs.
+        </p>
+        <pre><code>const subscriptions = [
+  { name: "ChatGPT Plus", price: 20 },
+  { name: "Netflix Standard", price: 15 },
+  { name: "Spotify", price: 10 }
+];
+
+const total = subscriptions
+  .map((item) =&gt; item.price)
+  .reduce((sum, price) =&gt; sum + price, 0);
+
+console.log('Monthly total: $' + total);
+</code></pre>
+      </section>
+    </main>
+    <footer>
+      <h2>Stay in touch</h2>
+      <p>Join us on social media and share your feedback</p>
+      <nav aria-label="Social media">
+        <ul>
+          <li>
+            <a href="https://telegram.org" target="_blank">Telegram</a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+          </li>
+          <li>
+            <a href="https://twitter.com" target="_blank">Twitter</a>
+          </li>
+        </ul>
+      </nav>
+      <p>&copy; 2025 SubCentral. All right not reserved.</p>
+    </footer>
+  </body>
+</html>
