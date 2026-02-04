@@ -8,162 +8,181 @@
       content="SubCentral helps you keep track of your subscriptions: analyze your expenses, discover new features, and stay up-to-date with updates."
     />
     <title>SubCentral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header>
-      <div>
-        <a href="#hero"
-          ><strong
-            ><img
-              src="images/subcentral.svg"
-              alt="SubCentral logo"
-              width="57" /></strong
-        ></a>
+    <header class="header">
+      <div class="header__logo">
+        <a href="#hero">
+          <img src="images/subcentral.svg" alt="SubCentral logo" width="57" />
+        </a>
       </div>
-      <div>
-        <button type="button">Sign up</button>
-        <button type="button">Log in</button>
+      <div class="header__buttons">
+        <button class="button button--secondary" type="button">Sign up</button>
+        <button class="button button--primary" type="button">Log in</button>
       </div>
     </header>
     <main>
-      <section id="hero">
-        <article>
-          <header>
-            <h1>SubCentral: subscriptions under control</h1>
-            <h2>Save time by combining services in one place.</h2>
-          </header>
-          <p>
+      <section class="hero" id="hero">
+        <article class="hero__content">
+          <h1 class="hero__title">SubCentral: subscriptions under control</h1>
+          <p class="hero__subtitle">
+            Save time by combining services in one place.
+          </p>
+          <p class="hero__text">
             SubCentral helps you <em>consciously</em> choose services and track
             your expenses. We show key dates, prices, service strengths, and
             remind you that sometimes it's worth <del>overpaying</del>
             <ins>cancel unnecessary subscriptions</ins>.
           </p>
         </article>
-        <aside>
-          <h2>What's new</h2>
-          <ul>
+        <aside class="hero__news">
+          <h2 class="hero__news-title">What's new</h2>
+          <ul class="hero__news-list">
             <li>
               <strong>We're open!</strong> The first users get
               <em>instant respect</em>.
             </li>
             <li>Spending analytics - coming soon... <span>&#128064;</span></li>
           </ul>
-          <p>Stay tuned for updates - news comes out every week.</p>
+          <p class="hero__news-note">
+            Stay tuned for updates - news comes out every week.
+          </p>
         </aside>
       </section>
-      <section id="categories">
-        <header>
-          <h2>Categories</h2>
-        </header>
-        <nav aria-label="Filter by categories">
-          <ul>
-            <li><a href="#subscription-cards">Video</a></li>
-            <li><a href="#subscription-cards">Music</a></li>
-            <li><a href="#subscription-cards">Education</a></li>
-            <li><a href="#subscription-cards">AI & Productivity</a></li>
+      <section class="categories" id="categories">
+        <nav class="categories__nav" aria-label="Filter by categories">
+          <ul class="categories__list">
+            <li class="categories__item">
+              <a class="categories__link" href="#subscription-cards">Video</a>
+            </li>
+            <li class="categories__item">
+              <a class="categories__link" href="#subscription-cards">Music</a>
+            </li>
+            <li class="categories__item">
+              <a class="categories__link" href="#subscription-cards"
+                >Education</a
+              >
+            </li>
+            <li class="categories__item">
+              <a class="categories__link" href="#subscription-cards"
+                >AI & Productivity</a
+              >
+            </li>
           </ul>
         </nav>
       </section>
-      <section id="subscription-cards">
-        <header>
-          <h2>Subscription cards</h2>
-        </header>
-        <article>
-          <header>
-            <img src="images/chatgpt.svg" alt="ChatGPT logo" width="80" />
-            <h3>ChatGPT Plus</h3>
-            <h4>AI & Productivity</h4>
-          </header>
-          <p>
-            Advanced access to GPT-5 models for tasks ranging from creative work
-            to data analysis.
-          </p>
-          <p><strong>Price:</strong> $20 per month</p>
-        </article>
-        <article>
-          <header>
-            <img src="images/netflix.svg" alt="Netflix logo" width="80" />
-            <h3>Netflix Standard</h3>
-            <h4>Video</h4>
-          </header>
-          <p>
-            A popular video service with a library of TV series, movies, and
-            shows.
-          </p>
-          <p><strong>Price:</strong> $15.49 per month</p>
-        </article>
-        <article>
-          <header>
-            <img src="images/spotify.svg" alt="Spotify logo" width="80" />
-            <h3>Spotify Premium</h3>
-            <h4>Music</h4>
-          </header>
-          <p>
-            A music library with millions of tracks, podcasts, and personalized
-            recommendations.
-          </p>
-          <p><strong>Price:</strong> $10.99 per month</p>
-        </article>
-        <article>
-          <header>
+      <section class="cards" id="subscription-cards">
+        <div class="cards__grid">
+          <article class="card">
             <img
+              class="card__image"
+              src="images/chatgpt.svg"
+              alt="ChatGPT logo"
+              width="80"
+            />
+            <h3 class="card__title">ChatGPT Plus</h3>
+            <p class="card__category">AI & Productivity</p>
+            <p class="card__description">
+              Advanced access to GPT-5 models for tasks ranging from creative
+              work to data analysis.
+            </p>
+            <p class="card__price">$20 per month</p>
+          </article>
+          <article class="card">
+            <img
+              class="card__image"
+              src="images/netflix.svg"
+              alt="Netflix logo"
+              width="80"
+            />
+            <h3 class="card__title">Netflix Standard</h3>
+            <p class="card__category">Video</p>
+            <p class="card__description">
+              A popular video service with a library of TV series, movies, and
+              shows.
+            </p>
+            <p class="card__price">$15.49 per month</p>
+          </article>
+          <article class="card">
+            <img
+              class="card__image"
+              src="images/spotify.svg"
+              alt="Spotify logo"
+              width="80"
+            />
+            <h3 class="card__title">Spotify Premium</h3>
+            <p class="card__category">Music</p>
+            <p class="card__description">
+              A music library with millions of tracks, podcasts, and
+              personalized recommendations.
+            </p>
+            <p class="card__price">$10.99 per month</p>
+          </article>
+          <article class="card">
+            <img
+              class="card__image"
               src="images/youtube-premium.svg"
               alt="YouTube Premium logo"
               width="80"
             />
-            <h3>YouTube Premium</h3>
-            <h4>Video</h4>
-          </header>
-          <p>
-            Access YouTube without ads, plus exclusive content and YouTube
-            Music.
-          </p>
-          <p><strong>Price:</strong> $13.99 per month</p>
-        </article>
-        <article>
-          <header>
-            <img src="images/jetbrains.svg" alt="GetBrains logo" width="80" />
-            <h3>GetBrains</h3>
-            <h4>Education</h4>
-          </header>
-          <p>A platform programming platform.</p>
-          <p><strong>Price:</strong> $39.00 per month</p>
-        </article>
-        <article>
-          <header>
+            <h3 class="card__title">YouTube Premium</h3>
+            <p class="card__category">Video</p>
+            <p class="card__description">
+              Access YouTube without ads, plus exclusive content and YouTube
+              Music.
+            </p>
+            <p class="card__price">$13.99 per month</p>
+          </article>
+          <article class="card">
             <img
+              class="card__image"
+              src="images/jetbrains.svg"
+              alt="GetBrains logo"
+              width="80"
+            />
+            <h3 class="card__title">GetBrains</h3>
+            <p class="card__category">Education</p>
+            <p class="card__description">A platform programming platform.</p>
+            <p class="card__price">$39.00 per month</p>
+          </article>
+          <article class="card">
+            <img
+              class="card__image"
               src="images/applemusic.svg"
               alt="Apple Music logo"
               width="80"
             />
-            <h3>Apple Music</h3>
-            <h4>Music</h4>
-          </header>
-          <p>
-            Apple's music service with lossless audio, radio stations, and Siri
-            integration.
-          </p>
-          <p><strong>Price:</strong> $10.99 per month</p>
-        </article>
+            <h3 class="card__title">Apple Music</h3>
+            <p class="card__category">Music</p>
+            <p class="card__description">
+              Apple's music service with lossless audio, radio stations, and
+              Siri integration.
+            </p>
+            <p class="card__price">$10.99 per month</p>
+          </article>
+        </div>
       </section>
-      <section id="learn-more">
-        <header>
-          <h2>What users say</h2>
-        </header>
-        <blockquote>«Nice)»</blockquote>
-        <p>
+      <section class="quote" id="learn-more">
+        <h2 class="quote__heading">What users say</h2>
+        <blockquote class="quote__text">«Nice)»</blockquote>
+        <p class="quote__author">
           <cite>Nikitos, senior frontend developer</cite>
         </p>
       </section>
-      <section id="code-demo">
-        <header>
-          <h2>Try a quick snippet</h2>
-        </header>
-        <p>
+      <section class="code-demo" id="code-demo">
+        <h2 class="code-demo__title">Try a quick snippet</h2>
+        <p class="code-demo__text">
           Curious how SubCentral keeps track of your services? Here is a tiny
           JavaScript sketch that sums up monthly costs.
         </p>
-        <pre><code>const subscriptions = [
+        <pre class="code-demo__block"><code>const subscriptions = [
   { name: "ChatGPT Plus", price: 20 },
   { name: "Netflix Standard", price: 15 },
   { name: "Spotify", price: 10 }
@@ -177,23 +196,32 @@ console.log('Monthly total: $' + total);
 </code></pre>
       </section>
     </main>
-    <footer>
-      <h2>Stay in touch</h2>
-      <p>Join us on social media and share your feedback</p>
-      <nav aria-label="Social media">
-        <ul>
-          <li>
-            <a href="https://telegram.org" target="_blank">Telegram</a>
+    <footer class="footer">
+      <h2 class="footer__title">Stay in touch</h2>
+      <p class="footer__text">Join us on social media and share your feedback</p>
+      <nav class="footer__nav" aria-label="Social media">
+        <ul class="footer__list">
+          <li class="footer__item">
+            <a class="footer__link" href="https://telegram.org" target="_blank"
+              >Telegram</a
+            >
           </li>
-          <li>
-            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+          <li class="footer__item">
+            <a
+              class="footer__link"
+              href="https://www.instagram.com"
+              target="_blank"
+              >Instagram</a
+            >
           </li>
-          <li>
-            <a href="https://twitter.com" target="_blank">Twitter</a>
+          <li class="footer__item">
+            <a class="footer__link" href="https://twitter.com" target="_blank"
+              >Twitter</a
+            >
           </li>
         </ul>
       </nav>
-      <p>&copy; 2025 SubCentral. All right not reserved.</p>
+      <p class="footer__copyright">&copy; 2025 SubCentral. All right not reserved.</p>
     </footer>
   </body>
 </html>
