@@ -23,6 +23,9 @@ body {
 }
 
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -302,6 +305,64 @@ body {
   line-height: 1.7;
 }
 
+.pricing {
+  padding: 48px 32px;
+}
+
+.pricing__title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.pricing__subtitle {
+  color: var(--color-text-muted);
+  margin-bottom: 24px;
+}
+
+.pricing__table {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  width: 100%;
+  background-color: var(--color-surface);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.pricing__table thead,
+.pricing__table tbody,
+.pricing__table tr {
+  display: contents;
+}
+
+.pricing__table th,
+.pricing__table td {
+  padding: 16px;
+  text-align: left;
+}
+
+.pricing__table th {
+  background-color: var(--color-primary);
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pricing__table td {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.pricing__table tbody tr:nth-child(odd) td {
+  background-color: var(--color-surface);
+}
+
+.pricing__table tbody tr:nth-child(even) td {
+  background-color: var(--color-background);
+}
+
 .footer {
   padding: 32px;
   background-color: var(--color-text);
@@ -341,7 +402,220 @@ body {
   text-decoration: underline;
 }
 
+.footer__banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px 24px;
+  margin-bottom: 24px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+.footer__banner-text {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
 .footer__copyright {
   font-size: 0.8125rem;
   opacity: 0.6;
+}
+
+@media (max-width: 767px) {
+  .header {
+    padding: 12px 16px;
+  }
+
+  .header__buttons {
+    gap: 8px;
+  }
+
+  .button {
+    padding: 8px 12px;
+    font-size: 0.8125rem;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 24px 16px;
+    gap: 24px;
+  }
+
+  .hero__content {
+    padding: 24px;
+  }
+
+  .hero__title {
+    font-size: 1.75rem;
+  }
+
+  .hero__news {
+    flex: none;
+    width: 100%;
+  }
+
+  .categories {
+    padding: 12px 16px;
+  }
+
+  .categories__list {
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .categories__link {
+    white-space: nowrap;
+  }
+
+  .cards {
+    padding: 24px 16px;
+  }
+
+  .card {
+    flex: 0 0 100%;
+  }
+
+  .pricing {
+    padding: 24px 16px;
+  }
+
+  .pricing__table {
+    grid-template-columns: 1fr 1fr;
+    font-size: 0.875rem;
+  }
+
+  .pricing__table th,
+  .pricing__table td {
+    padding: 12px 8px;
+  }
+
+  .pricing__table th:nth-child(3),
+  .pricing__table th:nth-child(4),
+  .pricing__table td:nth-child(3),
+  .pricing__table td:nth-child(4) {
+    display: none;
+  }
+
+  .quote {
+    padding: 32px 16px;
+  }
+
+  .quote__text {
+    font-size: 1.25rem;
+  }
+
+  .code-demo {
+    padding: 32px 16px;
+  }
+
+  .code-demo__block {
+    padding: 16px;
+    font-size: 0.75rem;
+  }
+
+  .footer {
+    padding: 24px 16px;
+  }
+
+  .footer__banner {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hero {
+    padding: 32px 24px;
+  }
+
+  .hero__content {
+    padding: 24px;
+  }
+
+  .hero__title {
+    font-size: 2rem;
+  }
+
+  .hero__news {
+    flex: 0 0 280px;
+  }
+
+  .cards {
+    padding: 24px;
+  }
+
+  .card {
+    flex: 0 0 calc((100% - 24px) / 2);
+  }
+
+  .pricing {
+    padding: 32px 24px;
+  }
+
+  .quote {
+    padding: 32px 24px;
+  }
+
+  .code-demo {
+    padding: 32px 24px;
+  }
+
+  .footer__banner {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .header {
+    padding: 16px 48px;
+  }
+
+  .hero {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 48px;
+  }
+
+  .categories {
+    padding: 16px 48px;
+  }
+
+  .categories__nav {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .cards {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 32px 48px;
+  }
+
+  .pricing {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 48px;
+  }
+
+  .quote {
+    padding: 48px;
+  }
+
+  .code-demo {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 48px;
+  }
+
+  .footer {
+    padding: 32px 48px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .card {
+    flex: 0 0 calc((100% - 72px) / 4);
+  }
 }
