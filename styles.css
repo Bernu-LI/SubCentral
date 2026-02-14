@@ -43,6 +43,33 @@ body {
   gap: 12px;
 }
 
+.nav__list {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+}
+
+.nav__link {
+  display: block;
+  padding: 8px 14px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--color-text-muted);
+  border-radius: 6px;
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.nav__link:hover {
+  color: var(--color-primary);
+  background-color: #eef2ff;
+}
+
+.nav__link--active {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
 .button {
   padding: 10px 20px;
   font-family: inherit;
@@ -73,6 +100,23 @@ body {
 .button--primary:hover {
   background-color: var(--color-primary-dark);
   box-shadow: 0 4px 8px rgba(99, 102, 241, 0.4);
+}
+
+.page-intro {
+  padding: 48px 32px 0;
+}
+
+.page-intro__title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.page-intro__text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+  margin-bottom: 12px;
 }
 
 .hero {
@@ -423,9 +467,22 @@ body {
   opacity: 0.6;
 }
 
+.footer__load-time {
+  margin-top: 12px;
+  font-size: 0.8125rem;
+  opacity: 0.5;
+}
+
 @media (max-width: 767px) {
   .header {
     padding: 12px 16px;
+    flex-wrap: wrap;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    padding-top: 8px;
   }
 
   .header__buttons {
@@ -475,6 +532,10 @@ body {
 
   .card {
     flex: 0 0 100%;
+  }
+
+  .page-intro {
+    padding: 24px 16px 0;
   }
 
   .pricing {
@@ -549,6 +610,10 @@ body {
     flex: 0 0 calc((100% - 24px) / 2);
   }
 
+  .page-intro {
+    padding: 32px 24px 0;
+  }
+
   .pricing {
     padding: 32px 24px;
   }
@@ -591,6 +656,12 @@ body {
     max-width: 1400px;
     margin: 0 auto;
     padding: 32px 48px;
+  }
+
+  .page-intro {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 48px 48px 0;
   }
 
   .pricing {

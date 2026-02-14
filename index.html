@@ -15,6 +15,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script src="js/main.js"></script>
   </head>
   <body>
     <header class="header">
@@ -23,6 +24,14 @@
           <img src="images/subcentral.svg" alt="SubCentral logo" width="57" />
         </a>
       </div>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="/index.html">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="/pricing.html">Pricing</a></li>
+          <li class="nav__item"><a class="nav__link" href="/about.html">About</a></li>
+          <li class="nav__item"><a class="nav__link" href="/pages/about.html">Team</a></li>
+        </ul>
+      </nav>
       <div class="header__buttons">
         <button class="button button--secondary" type="button">Sign up</button>
         <button class="button button--primary" type="button">Log in</button>
@@ -168,84 +177,6 @@
             <p class="card__price">$10.99 per month</p>
           </article>
         </div>
-      </section>
-      <section class="pricing" id="pricing">
-        <h2 class="pricing__title">Pricing Comparison</h2>
-        <p class="pricing__subtitle">Compare monthly and annual subscription costs</p>
-        <table class="pricing__table">
-          <thead>
-            <tr>
-              <th>Subscription</th>
-              <th>Category</th>
-              <th>Monthly</th>
-              <th>Annual</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>ChatGPT Plus</td>
-              <td>AI & Productivity</td>
-              <td>$20.00</td>
-              <td>$200.00</td>
-            </tr>
-            <tr>
-              <td>Netflix Standard</td>
-              <td>Video</td>
-              <td>$15.49</td>
-              <td>$155.00</td>
-            </tr>
-            <tr>
-              <td>Spotify Premium</td>
-              <td>Music</td>
-              <td>$10.99</td>
-              <td>$120.00</td>
-            </tr>
-            <tr>
-              <td>YouTube Premium</td>
-              <td>Video</td>
-              <td>$13.99</td>
-              <td>$140.00</td>
-            </tr>
-            <tr>
-              <td>GetBrains</td>
-              <td>Education</td>
-              <td>$39.00</td>
-              <td>$390.00</td>
-            </tr>
-            <tr>
-              <td>Apple Music</td>
-              <td>Music</td>
-              <td>$10.99</td>
-              <td>$120.00</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-      <section class="quote" id="learn-more">
-        <h2 class="quote__heading">What users say</h2>
-        <blockquote class="quote__text">«Nice)»</blockquote>
-        <p class="quote__author">
-          <cite>Nikitos, senior frontend developer</cite>
-        </p>
-      </section>
-      <section class="code-demo" id="code-demo">
-        <h2 class="code-demo__title">Try a quick snippet</h2>
-        <p class="code-demo__text">
-          Curious how SubCentral keeps track of your services? Here is a tiny
-          JavaScript sketch that sums up monthly costs.
-        </p>
-        <pre class="code-demo__block"><code>const subscriptions = [
-  { name: "ChatGPT Plus", price: 20 },
-  { name: "Netflix Standard", price: 15 },
-  { name: "Spotify", price: 10 }
-];
-
-const total = subscriptions
-  .map((item) =&gt; item.price)
-  .reduce((sum, price) =&gt; sum + price, 0);
-
-console.log('Monthly total: $' + total);
-</code></pre>
       </section>
     </main>
     <footer class="footer">

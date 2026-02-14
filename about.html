@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Learn more about SubCentral and how we help you manage subscriptions."
+    />
+    <title>About - SubCentral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="js/main.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__logo">
+        <a href="/index.html">
+          <img src="images/subcentral.svg" alt="SubCentral logo" width="57" />
+        </a>
+      </div>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="/index.html">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="/pricing.html">Pricing</a></li>
+          <li class="nav__item"><a class="nav__link" href="/about.html">About</a></li>
+          <li class="nav__item"><a class="nav__link" href="/pages/about.html">Team</a></li>
+        </ul>
+      </nav>
+      <div class="header__buttons">
+        <button class="button button--secondary" type="button">Sign up</button>
+        <button class="button button--primary" type="button">Log in</button>
+      </div>
+    </header>
+    <main>
+      <section class="page-intro">
+        <h1 class="page-intro__title">About SubCentral</h1>
+        <p class="page-intro__text">
+          SubCentral is a service designed to help you take control of your
+          digital subscriptions. We believe that managing recurring payments
+          should be simple, transparent, and stress-free.
+        </p>
+        <p class="page-intro__text">
+          Our goal is to give you a clear picture of what you pay for, help you
+          discover better alternatives, and remind you before renewals so you
+          never get charged for something you no longer need.
+        </p>
+      </section>
+      <section class="quote" id="learn-more">
+        <h2 class="quote__heading">What users say</h2>
+        <blockquote class="quote__text">&#171;Nice)&#187;</blockquote>
+        <p class="quote__author">
+          <cite>Nikitos, senior frontend developer</cite>
+        </p>
+      </section>
+      <section class="code-demo" id="code-demo">
+        <h2 class="code-demo__title">Try a quick snippet</h2>
+        <p class="code-demo__text">
+          Curious how SubCentral keeps track of your services? Here is a tiny
+          JavaScript sketch that sums up monthly costs.
+        </p>
+        <pre class="code-demo__block"><code>const subscriptions = [
+  { name: "ChatGPT Plus", price: 20 },
+  { name: "Netflix Standard", price: 15 },
+  { name: "Spotify", price: 10 }
+];
+
+const total = subscriptions
+  .map((item) =&gt; item.price)
+  .reduce((sum, price) =&gt; sum + price, 0);
+
+console.log('Monthly total: $' + total);
+</code></pre>
+      </section>
+    </main>
+    <footer class="footer">
+      <h2 class="footer__title">Stay in touch</h2>
+      <p class="footer__text">Join us on social media and share your feedback</p>
+      <nav class="footer__nav" aria-label="Social media">
+        <ul class="footer__list">
+          <li class="footer__item">
+            <a class="footer__link" href="https://telegram.org" target="_blank"
+              >Telegram</a
+            >
+          </li>
+          <li class="footer__item">
+            <a
+              class="footer__link"
+              href="https://www.instagram.com"
+              target="_blank"
+              >Instagram</a
+            >
+          </li>
+          <li class="footer__item">
+            <a class="footer__link" href="https://twitter.com" target="_blank"
+              >Twitter</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <div class="footer__banner">
+        <p class="footer__banner-text">Download our mobile app and manage subscriptions on the go!</p>
+        <button class="button button--primary" type="button">Get the App</button>
+      </div>
+      <p class="footer__copyright">&copy; 2025 SubCentral. All right not reserved.</p>
+    </footer>
+  </body>
+</html>
