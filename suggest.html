@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Suggest a subscription service that you think is missing from SubCentral."
+    />
+    <title>Suggest - SubCentral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="js/main.js"></script>
+    <script src="js/suggest.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__logo">
+        <a href="/index.html">
+          <img src="images/subcentral.svg" alt="SubCentral logo" width="57" />
+        </a>
+      </div>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="/index.html">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="/pricing.html">Pricing</a></li>
+          <li class="nav__item"><a class="nav__link" href="/about.html">About</a></li>
+          <li class="nav__item"><a class="nav__link" href="/pages/about.html">Team</a></li>
+          <li class="nav__item"><a class="nav__link" href="/suggest.html">Suggest</a></li>
+        </ul>
+      </nav>
+      <div class="header__buttons">
+        <button class="button button--secondary" type="button">Sign up</button>
+        <button class="button button--primary" type="button">Log in</button>
+      </div>
+    </header>
+    <main>
+      <section class="page-intro">
+        <h1 class="page-intro__title">Suggest a Subscription</h1>
+        <p class="page-intro__text">
+          Think we're missing a great service? Let us know! Fill out the form
+          below and we'll consider adding it to our catalog.
+        </p>
+      </section>
+      <section class="suggest" id="suggest">
+        <form class="suggest-form" id="suggest-form">
+          <div class="suggest-form__group">
+            <label class="suggest-form__label" for="suggest-name">Name</label>
+            <input
+              class="suggest-form__input"
+              type="text"
+              id="suggest-name"
+              name="name"
+              required
+              minlength="2"
+              maxlength="100"
+              placeholder="e.g. Disney+"
+            />
+          </div>
+          <div class="suggest-form__group">
+            <label class="suggest-form__label" for="suggest-url">Website</label>
+            <input
+              class="suggest-form__input"
+              type="url"
+              id="suggest-url"
+              name="url"
+              placeholder="https://..."
+            />
+          </div>
+          <div class="suggest-form__group">
+            <label class="suggest-form__label" for="suggest-category">Category</label>
+            <select
+              class="suggest-form__select"
+              id="suggest-category"
+              name="category"
+              required
+            >
+              <option value="" disabled selected>Choose a category</option>
+              <option value="Video">Video</option>
+              <option value="Music">Music</option>
+              <option value="Education">Education</option>
+              <option value="AI & Productivity">AI & Productivity</option>
+            </select>
+          </div>
+          <div class="suggest-form__group">
+            <label class="suggest-form__label" for="suggest-price">Price ($ per month)</label>
+            <input
+              class="suggest-form__input"
+              type="number"
+              id="suggest-price"
+              name="price"
+              required
+              min="0.01"
+              max="9999"
+              step="0.01"
+              placeholder="9.99"
+            />
+          </div>
+          <div class="suggest-form__group">
+            <label class="suggest-form__label" for="suggest-reason">Why should we add this?</label>
+            <textarea
+              class="suggest-form__textarea"
+              id="suggest-reason"
+              name="reason"
+              required
+              minlength="10"
+              maxlength="500"
+              rows="3"
+              placeholder="Tell us why this service deserves a spot on SubCentral"
+            ></textarea>
+          </div>
+          <button class="button button--primary suggest-form__submit" type="submit">
+            Submit Suggestion
+          </button>
+        </form>
+      </section>
+      <section class="suggestions" id="suggestions">
+        <div class="suggestions__list" id="suggestions-list"></div>
+      </section>
+      <template id="suggestion-template">
+        <article class="suggestion">
+          <div class="suggestion__header">
+            <h3 class="suggestion__name"></h3>
+            <span class="suggestion__category"></span>
+          </div>
+          <p class="suggestion__reason"></p>
+          <div class="suggestion__footer">
+            <span class="suggestion__price"></span>
+            <a class="suggestion__link" target="_blank"></a>
+            <button class="suggestion__edit-btn button button--secondary" type="button">Edit</button>
+          </div>
+        </article>
+      </template>
+    </main>
+    <footer class="footer">
+      <h2 class="footer__title">Stay in touch</h2>
+      <p class="footer__text">Join us on social media and share your feedback</p>
+      <nav class="footer__nav" aria-label="Social media">
+        <ul class="footer__list">
+          <li class="footer__item">
+            <a class="footer__link" href="https://telegram.org" target="_blank"
+              >Telegram</a
+            >
+          </li>
+          <li class="footer__item">
+            <a
+              class="footer__link"
+              href="https://www.instagram.com"
+              target="_blank"
+              >Instagram</a
+            >
+          </li>
+          <li class="footer__item">
+            <a class="footer__link" href="https://twitter.com" target="_blank"
+              >Twitter</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <div class="footer__banner">
+        <p class="footer__banner-text">Download our mobile app and manage subscriptions on the go!</p>
+        <button class="button button--primary" type="button">Get the App</button>
+      </div>
+      <p class="footer__copyright">&copy; 2025 SubCentral. All right not reserved.</p>
+    </footer>
+  </body>
+</html>
