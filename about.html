@@ -16,6 +16,7 @@
     />
     <link rel="stylesheet" href="styles.css" />
     <script src="js/main.js"></script>
+    <script src="js/reviews.js"></script>
   </head>
   <body>
     <header class="header">
@@ -59,6 +60,24 @@
           <cite>Nikitos, senior frontend developer</cite>
         </p>
       </section>
+      <section class="reviews" id="reviews">
+        <div class="reviews__header">
+          <h2 class="reviews__title">User Reviews</h2>
+          <button class="button button--primary reviews__btn" id="load-reviews" type="button">
+            Load Reviews
+          </button>
+        </div>
+        <div class="reviews__loader" id="reviews-loader"></div>
+        <div class="reviews__error" id="reviews-error"></div>
+        <div class="reviews__list" id="reviews-list"></div>
+      </section>
+      <template id="review-template">
+        <article class="review">
+          <h3 class="review__name"></h3>
+          <span class="review__email"></span>
+          <p class="review__body"></p>
+        </article>
+      </template>
       <section class="code-demo" id="code-demo">
         <h2 class="code-demo__title">Try a quick snippet</h2>
         <p class="code-demo__text">
