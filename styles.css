@@ -662,7 +662,6 @@ body {
 }
 
 .reviews__loader {
-  display: none;
   width: 40px;
   height: 40px;
   margin: 32px auto;
@@ -679,7 +678,6 @@ body {
 }
 
 .reviews__error {
-  display: none;
   padding: 16px 20px;
   background-color: #fef2f2;
   color: #991b1b;

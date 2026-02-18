@@ -15,8 +15,10 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <script src="js/main.js"></script>
-    <script src="js/suggest.js"></script>
+    <script type="importmap">
+      { "imports": { "vue": "https://unpkg.com/vue@3/dist/vue.esm-browser.js" } }
+    </script>
+    <script type="module" src="js/suggestMain.js"></script>
   </head>
   <body>
     <header class="header">
@@ -25,15 +27,7 @@
           <img src="images/subcentral.svg" alt="SubCentral logo" width="57" />
         </a>
       </div>
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="/index.html">Home</a></li>
-          <li class="nav__item"><a class="nav__link" href="/pricing.html">Pricing</a></li>
-          <li class="nav__item"><a class="nav__link" href="/about.html">About</a></li>
-          <li class="nav__item"><a class="nav__link" href="/pages/about.html">Team</a></li>
-          <li class="nav__item"><a class="nav__link" href="/suggest.html">Suggest</a></li>
-        </ul>
-      </nav>
+      <nav class="nav" id="nav-app"></nav>
       <div class="header__buttons">
         <button class="button button--secondary" type="button">Sign up</button>
         <button class="button button--primary" type="button">Log in</button>
@@ -47,95 +41,7 @@
           below and we'll consider adding it to our catalog.
         </p>
       </section>
-      <section class="suggest" id="suggest">
-        <form class="suggest-form" id="suggest-form">
-          <div class="suggest-form__group">
-            <label class="suggest-form__label" for="suggest-name">Name</label>
-            <input
-              class="suggest-form__input"
-              type="text"
-              id="suggest-name"
-              name="name"
-              required
-              minlength="2"
-              maxlength="100"
-              placeholder="e.g. Disney+"
-            />
-          </div>
-          <div class="suggest-form__group">
-            <label class="suggest-form__label" for="suggest-url">Website</label>
-            <input
-              class="suggest-form__input"
-              type="url"
-              id="suggest-url"
-              name="url"
-              placeholder="https://..."
-            />
-          </div>
-          <div class="suggest-form__group">
-            <label class="suggest-form__label" for="suggest-category">Category</label>
-            <select
-              class="suggest-form__select"
-              id="suggest-category"
-              name="category"
-              required
-            >
-              <option value="" disabled selected>Choose a category</option>
-              <option value="Video">Video</option>
-              <option value="Music">Music</option>
-              <option value="Education">Education</option>
-              <option value="AI & Productivity">AI & Productivity</option>
-            </select>
-          </div>
-          <div class="suggest-form__group">
-            <label class="suggest-form__label" for="suggest-price">Price ($ per month)</label>
-            <input
-              class="suggest-form__input"
-              type="number"
-              id="suggest-price"
-              name="price"
-              required
-              min="0.01"
-              max="9999"
-              step="0.01"
-              placeholder="9.99"
-            />
-          </div>
-          <div class="suggest-form__group">
-            <label class="suggest-form__label" for="suggest-reason">Why should we add this?</label>
-            <textarea
-              class="suggest-form__textarea"
-              id="suggest-reason"
-              name="reason"
-              required
-              minlength="10"
-              maxlength="500"
-              rows="3"
-              placeholder="Tell us why this service deserves a spot on SubCentral"
-            ></textarea>
-          </div>
-          <button class="button button--primary suggest-form__submit" type="submit">
-            Submit Suggestion
-          </button>
-        </form>
-      </section>
-      <section class="suggestions" id="suggestions">
-        <div class="suggestions__list" id="suggestions-list"></div>
-      </section>
-      <template id="suggestion-template">
-        <article class="suggestion">
-          <div class="suggestion__header">
-            <h3 class="suggestion__name"></h3>
-            <span class="suggestion__category"></span>
-          </div>
-          <p class="suggestion__reason"></p>
-          <div class="suggestion__footer">
-            <span class="suggestion__price"></span>
-            <a class="suggestion__link" target="_blank"></a>
-            <button class="suggestion__edit-btn button button--secondary" type="button">Edit</button>
-          </div>
-        </article>
-      </template>
+      <div id="suggest-app"></div>
     </main>
     <footer class="footer">
       <h2 class="footer__title">Stay in touch</h2>
@@ -167,6 +73,7 @@
         <button class="button button--primary" type="button">Get the App</button>
       </div>
       <p class="footer__copyright">&copy; 2025 SubCentral. All right not reserved.</p>
+      <div id="load-time-app"></div>
     </footer>
   </body>
 </html>

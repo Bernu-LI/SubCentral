@@ -15,8 +15,10 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <script src="js/main.js"></script>
-    <script src="js/reviews.js"></script>
+    <script type="importmap">
+      { "imports": { "vue": "https://unpkg.com/vue@3/dist/vue.esm-browser.js" } }
+    </script>
+    <script type="module" src="js/aboutMain.js"></script>
   </head>
   <body>
     <header class="header">
@@ -25,15 +27,7 @@
           <img src="images/subcentral.svg" alt="SubCentral logo" width="57" />
         </a>
       </div>
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="/index.html">Home</a></li>
-          <li class="nav__item"><a class="nav__link" href="/pricing.html">Pricing</a></li>
-          <li class="nav__item"><a class="nav__link" href="/about.html">About</a></li>
-          <li class="nav__item"><a class="nav__link" href="/pages/about.html">Team</a></li>
-          <li class="nav__item"><a class="nav__link" href="/suggest.html">Suggest</a></li>
-        </ul>
-      </nav>
+      <nav class="nav" id="nav-app"></nav>
       <div class="header__buttons">
         <button class="button button--secondary" type="button">Sign up</button>
         <button class="button button--primary" type="button">Log in</button>
@@ -60,24 +54,7 @@
           <cite>Nikitos, senior frontend developer</cite>
         </p>
       </section>
-      <section class="reviews" id="reviews">
-        <div class="reviews__header">
-          <h2 class="reviews__title">User Reviews</h2>
-          <button class="button button--primary reviews__btn" id="load-reviews" type="button">
-            Load Reviews
-          </button>
-        </div>
-        <div class="reviews__loader" id="reviews-loader"></div>
-        <div class="reviews__error" id="reviews-error"></div>
-        <div class="reviews__list" id="reviews-list"></div>
-      </section>
-      <template id="review-template">
-        <article class="review">
-          <h3 class="review__name"></h3>
-          <span class="review__email"></span>
-          <p class="review__body"></p>
-        </article>
-      </template>
+      <section class="reviews" id="reviews-app"></section>
       <section class="code-demo" id="code-demo">
         <h2 class="code-demo__title">Try a quick snippet</h2>
         <p class="code-demo__text">
@@ -128,6 +105,7 @@ console.log('Monthly total: $' + total);
         <button class="button button--primary" type="button">Get the App</button>
       </div>
       <p class="footer__copyright">&copy; 2025 SubCentral. All right not reserved.</p>
+      <div id="load-time-app"></div>
     </footer>
   </body>
 </html>
